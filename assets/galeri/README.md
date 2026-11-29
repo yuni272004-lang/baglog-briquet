@@ -1,9 +1,10 @@
 # Dokumentasi Galeri EcoBriq
 
-Simpan dokumentasi asli kegiatan KKN EcoBriq di folder ini.
+Folder ini menyimpan aset dokumentasi kegiatan KKN EcoBriq.
 
-Nama file yang digunakan untuk dokumentasi penjemuran baglog:
-- `penjemuran-baglog.jpg` — foto penjemuran baglog jamur.
-- `penjemuran-baglog.mp4` — video proses penjemuran baglog jamur.
+File yang saat ini tersedia:
+- `penjemuran-baglog.jpeg`
+- `penjemuran-baglog1.jpeg`
+- `penjemuran-baglog.mp4`
 
-Pastikan file foto dan video benar-benar disalin ke folder ini sebelum ditampilkan pada halaman Galeri. Jangan mengganti dokumentasi asli dengan foto ilustrasi.
+Gunakan foto atau video pada halaman Galeri hanya setelah isi file dipastikan sesuai dengan dokumentasi kegiatan. Jangan mengganti dokumentasi asli dengan foto ilustrasi.
