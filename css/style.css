@@ -2106,3 +2106,10 @@ body:not(.single-page) .contact-card a {
         text-align: center;
     }
 }
+
+/* ===== NAVIGASI UTAMA MENETAP SAAT HALAMAN DIGULIR ===== */
+.single-page .home-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
