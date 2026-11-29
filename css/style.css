@@ -2081,3 +2081,28 @@ body:not(.single-page) .contact-card a {
         scroll-margin-top: 190px;
     }
 }
+
+/* ===== PENYESUAIAN TATA LETAK TABLET ECOBRIQ ===== */
+/* Gunakan ruang layar tablet dengan dua kolom tanpa mengubah desktop dan HP. */
+@media (min-width: 701px) and (max-width: 900px) {
+    .single-page .single-cards,
+    .single-page .program-grid,
+    .single-page .single-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .single-page .single-cards article,
+    .single-page .program-card {
+        min-width: 0;
+    }
+
+    .single-page .catalog-card {
+        gap: 20px;
+    }
+
+    .single-page .catalog-card .btn-whatsapp {
+        white-space: normal;
+        text-align: center;
+    }
+}
