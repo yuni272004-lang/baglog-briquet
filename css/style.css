@@ -2047,3 +2047,37 @@ body:not(.single-page) .contact-card a {
 @media (max-width: 480px) {
   .single-page .single-gallery .gallery-video { height: 210px; }
 }
+
+
+/* ===== NAVIGASI MOBILE: SEMUA MENU TERMASUK PENGEMBANG TERLIHAT ===== */
+@media (max-width: 800px) {
+    .single-page .home-nav nav {
+        flex-wrap: wrap;
+        overflow-x: visible;
+        overflow-y: visible;
+        scroll-snap-type: none;
+        gap: 2px 14px;
+        padding: 4px 2px 6px;
+    }
+
+    .single-page .home-nav nav a {
+        flex: 0 0 auto;
+        min-height: 40px;
+        padding: 6px 2px;
+        white-space: nowrap;
+    }
+
+    .single-page section[id] {
+        scroll-margin-top: 180px;
+    }
+}
+
+@media (max-width: 480px) {
+    .single-page .home-nav nav {
+        gap: 2px 12px;
+    }
+
+    .single-page section[id] {
+        scroll-margin-top: 190px;
+    }
+}
