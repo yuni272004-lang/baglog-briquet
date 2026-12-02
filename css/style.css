@@ -2113,3 +2113,21 @@ body:not(.single-page) .contact-card a {
     top: 0;
     z-index: 1000;
 }
+
+
+/* Tombol untuk membuka video galeri dalam tampilan besar */
+.single-page .gallery-video-wrap { position:relative; }
+.single-page .gallery-video-zoom {
+  position:absolute; right:12px; bottom:12px; z-index:2;
+  padding:7px 10px; border:0; border-radius:5px;
+  background:rgba(28,35,29,.9); color:#fff;
+  font:700 12px Arial,Helvetica,sans-serif; cursor:pointer;
+}
+.single-page .gallery-video-zoom:hover,
+.single-page .gallery-video-zoom:focus-visible { background:#f0c6a8; color:#242424; }
+.single-page .gallery-video-zoom:focus-visible { outline:3px solid #fff; outline-offset:2px; }
+.single-page .gallery-lightbox-video {
+  display:block; width:100%; max-height:75vh; border-radius:6px; background:#000;
+}
+.single-page .gallery-lightbox-video[hidden],
+.single-page .gallery-lightbox-image[hidden] { display:none; }
