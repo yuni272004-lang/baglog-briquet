@@ -121,10 +121,13 @@
         <figcaption>Penjemuran bahan baglog <small>Dokumentasi asli kegiatan EcoBriq</small></figcaption>
       </figure>
       <figure>
-        <video class="gallery-video" controls preload="metadata" playsinline poster="assets/galeri/penjemuran-baglog.jpeg" aria-label="Video dokumentasi penjemuran baglog jamur">
-          <source src="assets/galeri/penjemuran-baglog.mp4" type="video/mp4">
-          Browser Anda belum mendukung pemutaran video.
-        </video>
+        <div class="gallery-video-wrap">
+          <video class="gallery-video" controls preload="metadata" playsinline poster="assets/galeri/penjemuran-baglog.jpeg" aria-label="Video dokumentasi penjemuran baglog jamur">
+            <source src="assets/galeri/penjemuran-baglog.mp4" type="video/mp4">
+            Browser Anda belum mendukung pemutaran video.
+          </video>
+          <button class="gallery-video-zoom" type="button" data-full-video="assets/galeri/penjemuran-baglog.mp4" data-poster="assets/galeri/penjemuran-baglog.jpeg" data-caption="Video penjemuran baglog — dokumentasi asli kegiatan EcoBriq">Perbesar video ↗</button>
+        </div>
         <figcaption>Video penjemuran baglog <small>Dokumentasi asli kegiatan EcoBriq</small></figcaption>
       </figure>
       <figure>
@@ -135,10 +138,13 @@
         <figcaption>Pembakaran baglog <small>Dokumentasi asli proses karbonisasi menggunakan drum</small></figcaption>
       </figure>
       <figure>
-        <video class="gallery-video" controls preload="metadata" playsinline poster="assets/galeri/pembakaran-baglog.jpeg" aria-label="Video dokumentasi proses pembakaran baglog menggunakan drum">
-          <source src="assets/galeri/pembakaran-baglog.mp4" type="video/mp4">
-          Browser Anda belum mendukung pemutaran video.
-        </video>
+        <div class="gallery-video-wrap">
+          <video class="gallery-video" controls preload="metadata" playsinline poster="assets/galeri/pembakaran-baglog.jpeg" aria-label="Video dokumentasi proses pembakaran baglog menggunakan drum">
+            <source src="assets/galeri/pembakaran-baglog.mp4" type="video/mp4">
+            Browser Anda belum mendukung pemutaran video.
+          </video>
+          <button class="gallery-video-zoom" type="button" data-full-video="assets/galeri/pembakaran-baglog.mp4" data-poster="assets/galeri/pembakaran-baglog.jpeg" data-caption="Video pembakaran baglog — dokumentasi asli proses karbonisasi menggunakan drum">Perbesar video ↗</button>
+        </div>
         <figcaption>Video pembakaran baglog <small>Dokumentasi asli proses karbonisasi menggunakan drum</small></figcaption>
       </figure>
       <figure>
@@ -152,6 +158,7 @@
     <dialog class="gallery-lightbox" aria-label="Pratinjau foto galeri">
       <button class="gallery-close" type="button" aria-label="Tutup foto">×</button>
       <img class="gallery-lightbox-image" src="" alt="">
+      <video class="gallery-lightbox-video" controls playsinline hidden></video>
       <p class="gallery-lightbox-caption"></p>
     </dialog>
   </section>
@@ -197,13 +204,32 @@
   const lightbox = document.querySelector('.gallery-lightbox');
   if (gallery && lightbox) {
     const preview = lightbox.querySelector('.gallery-lightbox-image');
+    const videoPreview = lightbox.querySelector('.gallery-lightbox-video');
     const caption = lightbox.querySelector('.gallery-lightbox-caption');
     const closeButton = lightbox.querySelector('.gallery-close');
 
     gallery.addEventListener('click', (event) => {
+      const videoTrigger = event.target.closest('.gallery-video-zoom');
+      if (videoTrigger) {
+        preview.hidden = true;
+        preview.removeAttribute('src');
+        videoPreview.hidden = false;
+        videoPreview.poster = videoTrigger.dataset.poster || '';
+        videoPreview.src = videoTrigger.dataset.fullVideo;
+        videoPreview.load();
+        caption.textContent = videoTrigger.dataset.caption || '';
+        lightbox.showModal();
+        return;
+      }
+
       const trigger = event.target.closest('.gallery-open');
       if (!trigger) return;
       const image = trigger.querySelector('img');
+      videoPreview.pause();
+      videoPreview.hidden = true;
+      videoPreview.removeAttribute('src');
+      videoPreview.load();
+      preview.hidden = false;
       preview.src = trigger.dataset.fullImage;
       preview.alt = image?.alt || 'Foto dokumentasi EcoBriq';
       caption.textContent = trigger.dataset.caption || '';
@@ -214,7 +240,14 @@
     lightbox.addEventListener('click', (event) => {
       if (event.target === lightbox) lightbox.close();
     });
-    lightbox.addEventListener('close', () => { preview.removeAttribute('src'); });
+    lightbox.addEventListener('close', () => {
+      preview.removeAttribute('src');
+      preview.hidden = false;
+      videoPreview.pause();
+      videoPreview.removeAttribute('src');
+      videoPreview.load();
+      videoPreview.hidden = true;
+    });
   }
 
   // Tombol kembali ke atas hanya tampil setelah hero terlewati.
