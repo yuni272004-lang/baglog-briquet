@@ -704,7 +704,7 @@ img {
 /* ===== BERANDA BERGAYA EDITORIAL ===== */
 .home-page{background:#faf1e7;color:#2c211a;font-family:Arial,Helvetica,sans-serif}
 .home-nav{background:#8f2f08;color:#fff;border:0;padding:18px 4.5%;gap:22px}
-.home-nav .logo{color:#fff;font-family:Georgia,serif;font-size:28px;font-weight:500}
+.home-nav .logo{color:#fff;font-family:Arial,Helvetica,sans-serif;font-size:28px;font-weight:500}
 .home-nav nav{gap:clamp(12px,2.4vw,32px)}
 .home-nav nav a{color:#fff;font-size:11px;font-weight:700;letter-spacing:.3px}
 .home-nav nav a:hover,.home-nav nav a.active{color:#ffd5b6}
