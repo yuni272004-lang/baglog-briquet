@@ -1,6 +1,6 @@
-# Dokumentasi Galeri EcoBriq
+# Dokumentasi Galeri EcoBriket
 
-Folder ini menyimpan aset dokumentasi kegiatan KKN EcoBriq.
+Folder ini menyimpan aset dokumentasi kegiatan KKN EcoBriket.
 
 File yang saat ini tersedia:
 - `penjemuran-baglog.jpeg`
