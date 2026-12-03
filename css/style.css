@@ -2303,3 +2303,72 @@ body:not(.single-page) .contact-card a {
 .single-page a:focus-visible {
     outline-color: #F2F2F5;
 }
+
+
+/* ===== PENYESUAIAN GRAFIT LEBIH GELAP DAN LEMBUT ===== */
+.single-page,
+.single-page main,
+.single-page .home-nav,
+.single-page .footer {
+    background: #1B1B1F;
+    color: #E2E2E7;
+}
+.single-page .shop-hero,
+.single-page .single-section:not(.single-tinted) {
+    background: #29292F;
+    color: #E2E2E7;
+}
+.single-page .single-section.single-tinted {
+    background: #323239;
+    color: #E2E2E7;
+}
+.single-page .single-cards article,
+.single-page .program-card,
+.single-page .single-gallery figure,
+.single-page .catalog-card,
+.single-page .developer-card,
+.single-page .ecobriket-faq details,
+.single-page .single-safety,
+.single-page .program-note {
+    background: #414149;
+    color: #E2E2E7;
+    border-color: #55555F;
+}
+.single-page .single-heading h2,
+.single-page .single-heading p,
+.single-page .single-cards h3,
+.single-page .single-cards p,
+.single-page .program-card h3,
+.single-page .program-card p,
+.single-page .program-card li,
+.single-page .single-gallery figcaption,
+.single-page .catalog-card h3,
+.single-page .catalog-card p,
+.single-page .catalog-card small,
+.single-page .developer-card h3,
+.single-page .developer-card p,
+.single-page .ecobriket-faq h3,
+.single-page .ecobriket-faq summary,
+.single-page .ecobriket-faq details p,
+.single-page .single-safety,
+.single-page .program-note,
+.single-page .home-nav nav a,
+.single-page .home-nav .logo,
+.single-page .footer p,
+.single-page .footer small {
+    color: #E2E2E7;
+}
+.single-page .shop-hero h1,
+.single-page .shop-hero-copy p {
+    color: #E2E2E7;
+}
+.single-page .shop-hero h1 em,
+.single-page .shop-kicker,
+.single-page .single-steps b,
+.single-page .program-note strong {
+    color: #B8B8C2;
+}
+.single-page .program-number {
+    background: #55555F;
+    color: #F2F2F5;
+}
