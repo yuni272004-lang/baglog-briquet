@@ -1,6 +1,6 @@
 <?php
 /**
- * EcoBriq menggunakan index.html sebagai halaman utama statis.
+ * ecobriket menggunakan index.html sebagai halaman utama statis.
  * Arahkan pengunjung dari alamat lama index.php ke halaman utama.
  */
 header('Location: index.html', true, 301);
@@ -12,9 +12,9 @@ exit;
   <meta charset="utf-8">
   <meta http-equiv="refresh" content="0; url=index.html">
   <meta name="robots" content="noindex">
-  <title>Mengarahkan ke EcoBriq</title>
+  <title>Mengarahkan ke ecobriket</title>
 </head>
 <body>
-  <p>Halaman utama EcoBriq telah dipindahkan. <a href="index.html">Buka website EcoBriq</a>.</p>
+  <p>Halaman utama ecobriket telah dipindahkan. <a href="index.html">Buka website ecobriket</a>.</p>
 </body>
 </html>
