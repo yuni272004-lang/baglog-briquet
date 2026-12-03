@@ -2372,3 +2372,31 @@ body:not(.single-page) .contact-card a {
     background: #55555F;
     color: #F2F2F5;
 }
+
+
+/* ===== LOGO IDENTITAS KEGIATAN KKN ===== */
+.single-page .kkn-logos {
+  max-width: 1100px;
+  margin: 28px auto 30px;
+  padding: 18px;
+  border-radius: 12px;
+  background: #f7f7f7;
+  text-align: center;
+}
+.single-page .kkn-logos h3 {
+  margin: 0 0 14px;
+  color: #202020;
+  font-size: 16px;
+}
+.single-page .kkn-logos img {
+  display: block;
+  width: 100%;
+  max-width: 1000px;
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain;
+}
+@media (max-width: 600px) {
+  .single-page .kkn-logos { margin: 22px 0; padding: 10px; }
+  .single-page .kkn-logos h3 { font-size: 14px; }
+}
