@@ -1,20 +1,20 @@
-# Tanya Jawab Presentasi EcoBriq
+# Tanya Jawab Presentasi ecobriket
 
-Kumpulan contoh pertanyaan yang mungkin muncul saat presentasi website EcoBriq. Jawaban di bawah disusun berdasarkan isi website. Sesuaikan jawaban tentang pelaksanaan lapangan dengan pengalaman dan bukti kegiatan yang benar-benar dimiliki.
+Kumpulan contoh pertanyaan yang mungkin muncul saat presentasi website ecobriket. Jawaban di bawah disusun berdasarkan isi website. Sesuaikan jawaban tentang pelaksanaan lapangan dengan pengalaman dan bukti kegiatan yang benar-benar dimiliki.
 
 ## A. Latar belakang dan tujuan
 
-### 1. Apa itu EcoBriq?
-EcoBriq adalah media informasi dan edukasi mengenai potensi pemanfaatan limbah baglog jamur menjadi briket. Website ini memuat pengenalan produk, potensi dampak, program KKN, tutorial, katalog, dan dokumentasi.
+### 1. Apa itu ecobriket?
+ecobriket adalah media informasi dan edukasi mengenai potensi pemanfaatan limbah baglog jamur menjadi briket. Website ini memuat pengenalan produk, potensi dampak, program KKN, tutorial, katalog, dan dokumentasi.
 
 ### 2. Mengapa memilih topik limbah baglog jamur?
 Topik ini dipilih untuk mengenalkan kemungkinan pemanfaatan kembali bahan sisa dari budidaya jamur. Baglog bekas perlu dipilah dan diolah dengan tepat sebelum dapat dimanfaatkan sebagai bahan briket.
 
 ### 3. Apa tujuan pembuatan website?
-Tujuannya adalah menyajikan informasi EcoBriq dalam satu media yang mudah diakses, menjelaskan gambaran proses pengolahan, menampilkan dokumentasi, serta menyediakan jalur komunikasi untuk pertanyaan produk.
+Tujuannya adalah menyajikan informasi ecobriket dalam satu media yang mudah diakses, menjelaskan gambaran proses pengolahan, menampilkan dokumentasi, serta menyediakan jalur komunikasi untuk pertanyaan produk.
 
-### 4. Apa hubungan EcoBriq dengan kegiatan KKN?
-Website menyebut EcoBriq sebagai program KKN Kelompok 28 yang mengangkat edukasi, pengenalan proses pengolahan, dan pengembangan produk briket di Desa Beririjarak, Kecamatan Wanasaba, Kabupaten Lombok Timur.
+### 4. Apa hubungan ecobriket dengan kegiatan KKN?
+Website menyebut ecobriket sebagai program KKN Kelompok 28 yang mengangkat edukasi, pengenalan proses pengolahan, dan pengembangan produk briket di Desa Beririjarak, Kecamatan Wanasaba, Kabupaten Lombok Timur.
 
 ## B. Isi dan proses pembuatan briket
 
@@ -76,7 +76,7 @@ Jawab berdasarkan kendala yang benar-benar dialami. Contoh aspek yang dapat dije
 Pengembangan dapat diarahkan pada penambahan dokumentasi kegiatan yang terverifikasi, pembaruan informasi produk setelah spesifikasi dan harga ditetapkan, serta pencatatan data evaluasi program.
 
 ### 22. Apa kesimpulan dari proyek ini?
-EcoBriq menyajikan informasi edukatif tentang potensi pemanfaatan limbah baglog jamur menjadi briket melalui sebuah website. Website menjadi media pendukung penyampaian program KKN; klaim tentang hasil produksi dan dampak nyata tetap perlu didukung bukti lapangan.
+ecobriket menyajikan informasi edukatif tentang potensi pemanfaatan limbah baglog jamur menjadi briket melalui sebuah website. Website menjadi media pendukung penyampaian program KKN; klaim tentang hasil produksi dan dampak nyata tetap perlu didukung bukti lapangan.
 
 ---
 
