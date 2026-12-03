@@ -2452,3 +2452,39 @@ body:not(.single-page) .contact-card a {
   color: #173e29 !important;
   border-left-color: #a8d5b3 !important;
 }
+
+
+/* Koreksi: warna hijau EcoBriket diterapkan pada judul tiap bagian,
+   bukan pada seluruh latar belakang section. */
+.single-page .single-section {
+  background: #29292f !important;
+  color: #f5f1ec;
+}
+.single-page .single-section.single-tinted {
+  background: #323239 !important;
+}
+.single-page .single-section .single-heading h2 {
+  color: #8fca9a !important;
+}
+.single-page .single-section .single-heading .shop-kicker {
+  color: #b8e6c0 !important;
+}
+.single-page .single-section .single-heading p {
+  color: #d1cbc5 !important;
+}
+.single-page .single-section .single-cards article,
+.single-page .single-section .program-card,
+.single-page .single-section .developer-card,
+.single-page .single-section .single-gallery figure,
+.single-page .single-section .catalog-card,
+.single-page .single-section .ecobriket-faq details {
+  background: #35353b !important;
+  border-color: #45454d !important;
+  color: #f5f1ec;
+}
+.single-page .single-section .single-cards article p,
+.single-page .single-section .program-card p,
+.single-page .single-section .developer-card p,
+.single-page .single-section .catalog-card p {
+  color: #d1cbc5 !important;
+}
