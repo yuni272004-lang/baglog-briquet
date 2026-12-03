@@ -1,14 +1,14 @@
-# Panduan Presentasi Website EcoBriq
+# Panduan Presentasi Website ecobriket
 
-Dokumen ini membantu pengembang menjelaskan website EcoBriq saat presentasi atau penilaian kegiatan KKN. Sesuaikan penjelasan dengan kondisi dan dokumentasi kegiatan yang benar-benar tersedia.
+Dokumen ini membantu pengembang menjelaskan website ecobriket saat presentasi atau penilaian kegiatan KKN. Sesuaikan penjelasan dengan kondisi dan dokumentasi kegiatan yang benar-benar tersedia.
 
 ## 1. Pembukaan
 
-"Website EcoBriq merupakan media informasi dan edukasi yang dikembangkan dalam kegiatan KKN Fakultas Teknik Universitas Hamzanwadi di Desa Beririjarak, Kecamatan Wanasaba, Kabupaten Lombok Timur. Website ini memperkenalkan potensi pemanfaatan limbah baglog jamur sebagai bahan baku briket."
+"Website ecobriket merupakan media informasi dan edukasi yang dikembangkan dalam kegiatan KKN Fakultas Teknik Universitas Hamzanwadi di Desa Beririjarak, Kecamatan Wanasaba, Kabupaten Lombok Timur. Website ini memperkenalkan potensi pemanfaatan limbah baglog jamur sebagai bahan baku briket."
 
 ## 2. Urutan demonstrasi website
 
-1. **Beranda** — jelaskan identitas EcoBriq dan tujuan utama website.
+1. **Beranda** — jelaskan identitas ecobriket dan tujuan utama website.
 2. **Pengenalan produk** — tunjukkan penjelasan bahan baku dan gambaran proses pemanfaatannya.
 3. **Dampak kegiatan** — jelaskan potensi manfaat lingkungan dan masyarakat. Gunakan kata "potensi" jika belum ada data dampak terukur.
 4. **Program KKN** — jelaskan hubungan website dengan program kerja KKN.
@@ -28,7 +28,7 @@ Dokumen ini membantu pengembang menjelaskan website EcoBriq saat presentasi atau
 
 ## 4. Contoh penjelasan singkat
 
-"EcoBriq dirancang sebagai website satu halaman agar pengunjung dapat menemukan informasi utama dengan mudah. Kontennya meliputi pengenalan produk, potensi dampak, program KKN, tutorial, katalog, galeri, dan identitas pengembang. Galeri digunakan untuk memperlihatkan dokumentasi yang tersedia, sedangkan tombol WhatsApp menjadi sarana bagi pengunjung untuk menanyakan informasi produk lebih lanjut."
+"ecobriket dirancang sebagai website satu halaman agar pengunjung dapat menemukan informasi utama dengan mudah. Kontennya meliputi pengenalan produk, potensi dampak, program KKN, tutorial, katalog, galeri, dan identitas pengembang. Galeri digunakan untuk memperlihatkan dokumentasi yang tersedia, sedangkan tombol WhatsApp menjadi sarana bagi pengunjung untuk menanyakan informasi produk lebih lanjut."
 
 ## 5. Persiapan sebelum presentasi
 
@@ -49,4 +49,4 @@ Dokumen ini membantu pengembang menjelaskan website EcoBriq saat presentasi atau
 
 ## 7. Penutup
 
-"Melalui EcoBriq, informasi mengenai potensi pemanfaatan limbah baglog jamur disajikan dalam satu media yang mudah diakses. Website ini diharapkan dapat membantu penyampaian informasi program KKN dan menjadi sarana edukasi bagi masyarakat maupun pengunjung."
+"Melalui ecobriket, informasi mengenai potensi pemanfaatan limbah baglog jamur disajikan dalam satu media yang mudah diakses. Website ini diharapkan dapat membantu penyampaian informasi program KKN dan menjadi sarana edukasi bagi masyarakat maupun pengunjung."
