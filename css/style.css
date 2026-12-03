@@ -746,7 +746,7 @@ img {
 @media(max-width:480px){.service-strip{margin-left:3%;margin-right:3%;padding:12px 8px}.service-strip>div{padding:8px 5px}.service-strip strong{font-size:8px}.service-strip small{font-size:8px}.shop-tiles img{height:120px}.occasion-links b{font-size:7px}.newsletter{align-items:flex-start;flex-direction:column}.shop-hero h1{font-size:38px}}
 
 
-/* ===== SISTEM DESAIN ECOBRIQ UNTUK SEMUA HALAMAN ===== */
+/* ===== SISTEM DESAIN ecobriket UNTUK SEMUA HALAMAN ===== */
 :root{
  --green:#285238;--green-dark:#183b28;--green-light:#e7efe2;
  --cream:#f8f1e8;--text:#30271f;--muted:#78685b;--white:#fffaf5;
@@ -1012,7 +1012,7 @@ button, input, textarea, select {
     color: #000;
 }
 
-/* ===== SINGLE-PAGE ECOBRIQ: navigasi tetap dan enam bagian utama ===== */
+/* ===== SINGLE-PAGE ecobriket: navigasi tetap dan enam bagian utama ===== */
 .single-page { background:#ece9e4; color:#f5f1ec; }
 .single-page .home-nav { position:sticky; top:0; z-index:1000; width:100%; margin:0; border-radius:0; padding:14px 4%; background:#242424; box-shadow:0 4px 18px #0002; }
 .single-page .home-nav nav { flex-wrap:wrap; justify-content:flex-end; gap:8px clamp(10px,1.6vw,22px); }
@@ -1062,7 +1062,7 @@ button, input, textarea, select {
 }
 
 
-/* ===== PROGRAM KKN ECOBRIQ ===== */
+/* ===== PROGRAM KKN ecobriket ===== */
 .single-page .program-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
 .single-page .program-card { display:flex; align-items:flex-start; gap:15px; padding:22px; border:1px solid #51463f; border-radius:10px; background:#353535; }
 .single-page .program-number { display:grid; place-items:center; flex:0 0 42px; height:42px; border-radius:8px; background:#514238; color:#f0c6a8; font-weight:800; }
@@ -1148,29 +1148,29 @@ button, input, textarea, select {
 
 
 /* ===== ANIMASI MASUK HALAMAN & TRANSISI KONTEN ===== */
-@keyframes ecobriqFadeUp {
+@keyframes ecobriketFadeUp {
     from { opacity: 0; transform: translateY(22px); }
     to { opacity: 1; transform: translateY(0); }
 }
-@keyframes ecobriqImageIn {
+@keyframes ecobriketImageIn {
     from { opacity: 0; transform: scale(1.035); }
     to { opacity: 1; transform: scale(1); }
 }
 .single-page .single-hero .shop-hero-copy {
-    animation: ecobriqFadeUp .75s cubic-bezier(.2,.7,.2,1) both;
+    animation: ecobriketFadeUp .75s cubic-bezier(.2,.7,.2,1) both;
 }
 .single-page .single-hero .shop-hero-photo {
-    animation: ecobriqImageIn 1s ease both;
+    animation: ecobriketImageIn 1s ease both;
 }
 .single-page .single-heading .shop-kicker {
     display: inline-block;
-    animation: ecobriqFadeUp .55s ease both;
+    animation: ecobriketFadeUp .55s ease both;
 }
 .single-page .single-heading h2 {
-    animation: ecobriqFadeUp .7s .08s ease both;
+    animation: ecobriketFadeUp .7s .08s ease both;
 }
 .single-page .single-heading p {
-    animation: ecobriqFadeUp .7s .16s ease both;
+    animation: ecobriketFadeUp .7s .16s ease both;
 }
 .single-page .single-steps li {
     transition: color .25s ease, transform .25s ease;
@@ -1230,24 +1230,24 @@ button, input, textarea, select {
 }
 
 
-/* ===== FAQ KATALOG ECOBRIQ ===== */
-.single-page .ecobriq-faq { max-width:900px; margin:34px auto 0; }
-.single-page .ecobriq-faq h3 { margin:0 0 16px; color:#f7f1e9; font-size:clamp(20px,2.5vw,26px); }
-.single-page .ecobriq-faq details { margin:0 0 10px; border:1px solid #51463f; border-radius:8px; background:#353535; }
-.single-page .ecobriq-faq summary { position:relative; padding:17px 48px 17px 18px; color:#fff; font-weight:700; cursor:pointer; list-style:none; }
-.single-page .ecobriq-faq summary::-webkit-details-marker { display:none; }
-.single-page .ecobriq-faq summary::after { content:"+"; position:absolute; top:50%; right:18px; color:#f0c6a8; font-size:23px; line-height:1; transform:translateY(-50%); }
-.single-page .ecobriq-faq details[open] summary::after { content:"−"; }
-.single-page .ecobriq-faq summary:focus-visible { outline:2px solid #f0c6a8; outline-offset:3px; border-radius:6px; }
-.single-page .ecobriq-faq details p { margin:0; padding:0 18px 18px; color:#d1cbc5; line-height:1.75; font-size:14px; }
+/* ===== FAQ KATALOG ecobriket ===== */
+.single-page .ecobriket-faq { max-width:900px; margin:34px auto 0; }
+.single-page .ecobriket-faq h3 { margin:0 0 16px; color:#f7f1e9; font-size:clamp(20px,2.5vw,26px); }
+.single-page .ecobriket-faq details { margin:0 0 10px; border:1px solid #51463f; border-radius:8px; background:#353535; }
+.single-page .ecobriket-faq summary { position:relative; padding:17px 48px 17px 18px; color:#fff; font-weight:700; cursor:pointer; list-style:none; }
+.single-page .ecobriket-faq summary::-webkit-details-marker { display:none; }
+.single-page .ecobriket-faq summary::after { content:"+"; position:absolute; top:50%; right:18px; color:#f0c6a8; font-size:23px; line-height:1; transform:translateY(-50%); }
+.single-page .ecobriket-faq details[open] summary::after { content:"−"; }
+.single-page .ecobriket-faq summary:focus-visible { outline:2px solid #f0c6a8; outline-offset:3px; border-radius:6px; }
+.single-page .ecobriket-faq details p { margin:0; padding:0 18px 18px; color:#d1cbc5; line-height:1.75; font-size:14px; }
 @media(max-width:480px) {
-  .single-page .ecobriq-faq summary { padding:15px 42px 15px 14px; font-size:14px; }
-  .single-page .ecobriq-faq details p { padding:0 14px 15px; }
+  .single-page .ecobriket-faq summary { padding:15px 42px 15px 14px; font-size:14px; }
+  .single-page .ecobriket-faq details p { padding:0 14px 15px; }
 }
  
 
 /* ===== GALERI DOKUMENTASI & LIGHTBOX ===== */
-.single-page .ecobriq-gallery figure { overflow:hidden; }
+.single-page .ecobriket-gallery figure { overflow:hidden; }
 .single-page .gallery-open {
   position:relative; display:block; width:100%; padding:0; border:0;
   background:transparent; cursor:zoom-in; text-align:left;
@@ -1429,7 +1429,7 @@ button, input, textarea, select {
 }
 
 /* Target sentuh minimal 44px untuk kontrol yang paling sering digunakan. */
-.single-page .ecobriq-faq summary {
+.single-page .ecobriket-faq summary {
     display: flex;
     align-items: center;
     min-height: 48px;
@@ -1483,7 +1483,7 @@ button, input, textarea, select {
   .single-page .back-to-top { transition: none; }
 }
 
-/* ===== PENYEMPURNAAN AUDIT RESPONSIF ECOBRIQ (320px–DESKTOP) ===== */
+/* ===== PENYEMPURNAAN AUDIT RESPONSIF ecobriket (320px–DESKTOP) ===== */
 /* Mencegah elemen dekoratif atau grid memperlebar viewport tanpa
    memotong navigasi horizontal yang memang dapat digulir pengguna. */
 .single-page {
@@ -1745,7 +1745,7 @@ button, input, textarea, select {
 
 
 
-/* ===== HERO PHOTO ECOBRIQ: FINISH EDITORIAL & AESTETIS ===== */
+/* ===== HERO PHOTO ecobriket: FINISH EDITORIAL & AESTETIS ===== */
 .single-page .shop-hero-photo {
   isolation: isolate;
   overflow: hidden;
@@ -2082,7 +2082,7 @@ body:not(.single-page) .contact-card a {
     }
 }
 
-/* ===== PENYESUAIAN TATA LETAK TABLET ECOBRIQ ===== */
+/* ===== PENYESUAIAN TATA LETAK TABLET ecobriket ===== */
 /* Gunakan ruang layar tablet dengan dua kolom tanpa mengubah desktop dan HP. */
 @media (min-width: 701px) and (max-width: 900px) {
     .single-page .single-cards,
