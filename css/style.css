@@ -2203,3 +2203,22 @@ body:not(.single-page) .contact-card a {
 .single-page .single-gallery figcaption {
     color: #F2F2F5;
 }
+
+
+/* Hero beranda: gunakan grafit sedang, bukan hitam pekat */
+.single-page .shop-hero {
+    background: #3E3E45;
+    color: #F2F2F5;
+}
+.single-page .shop-hero h1 {
+    color: #F2F2F5;
+}
+.single-page .shop-hero h1 em {
+    color: #C9C9D2;
+}
+.single-page .shop-hero-copy p {
+    color: #F2F2F5;
+}
+.single-page .shop-hero .shop-kicker {
+    color: #C9C9D2;
+}
