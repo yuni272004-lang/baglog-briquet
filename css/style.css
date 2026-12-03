@@ -2222,3 +2222,84 @@ body:not(.single-page) .contact-card a {
 .single-page .shop-hero .shop-kicker {
     color: #C9C9D2;
 }
+
+
+/* ===== PALET GRAFIT MENYELURUH: SEMUA LATAR HALAMAN UTAMA ===== */
+.single-page,
+.single-page body {
+    background: #232327;
+    color: #F2F2F5;
+}
+.single-page .home-nav,
+.single-page .footer {
+    background: #232327;
+    color: #F2F2F5;
+}
+.single-page main {
+    background: #232327;
+}
+.single-page .shop-hero,
+.single-page .single-section:not(.single-tinted) {
+    background: #3E3E45;
+    color: #F2F2F5;
+}
+.single-page .single-section.single-tinted {
+    background: #63636E;
+    color: #F2F2F5;
+}
+.single-page .single-cards article,
+.single-page .program-card,
+.single-page .single-gallery figure,
+.single-page .catalog-card,
+.single-page .developer-card,
+.single-page .ecobriket-faq details,
+.single-page .single-safety,
+.single-page .program-note {
+    background: #63636E;
+    color: #F2F2F5;
+    border-color: #9A9AA6;
+}
+.single-page .single-heading h2,
+.single-page .single-heading p,
+.single-page .single-cards h3,
+.single-page .single-cards p,
+.single-page .program-card h3,
+.single-page .program-card p,
+.single-page .program-card li,
+.single-page .single-gallery figcaption,
+.single-page .catalog-card h3,
+.single-page .catalog-card p,
+.single-page .catalog-card small,
+.single-page .developer-card h3,
+.single-page .developer-card p,
+.single-page .ecobriket-faq h3,
+.single-page .ecobriket-faq summary,
+.single-page .ecobriket-faq details p,
+.single-page .single-safety,
+.single-page .program-note {
+    color: #F2F2F5;
+}
+.single-page .home-nav nav a,
+.single-page .home-nav .logo,
+.single-page .footer p,
+.single-page .footer small {
+    color: #C9C9D2;
+}
+.single-page .shop-hero h1,
+.single-page .shop-hero-copy p {
+    color: #F2F2F5;
+}
+.single-page .shop-hero h1 em,
+.single-page .shop-kicker,
+.single-page .single-steps b,
+.single-page .program-note strong {
+    color: #C9C9D2;
+}
+.single-page .program-number {
+    background: #9A9AA6;
+    color: #232327;
+}
+.single-page .single-page a:focus-visible,
+.single-page a:focus-visible {
+    outline-color: #F2F2F5;
+}
