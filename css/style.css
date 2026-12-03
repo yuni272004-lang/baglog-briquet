@@ -2401,3 +2401,14 @@ body:not(.single-page) .contact-card a {
   .single-page .footer-brand { gap: 9px; }
   .single-page .footer-brand img { width: 112px; max-height: 31px; }
 }
+
+
+/* Logo identitas diposisikan di bawah deskripsi footer */
+.single-page .footer-identity-logos {
+  display: block;
+  width: min(230px, 70vw);
+  max-height: 58px;
+  height: auto;
+  object-fit: contain;
+  margin: 10px auto 14px;
+}
