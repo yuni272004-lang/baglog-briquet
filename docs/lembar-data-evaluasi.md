@@ -1,12 +1,12 @@
-# Lembar Data dan Evaluasi Kegiatan EcoBriq
+# Lembar Data dan Evaluasi Kegiatan ecobriket
 
-Template ini digunakan untuk mencatat pelaksanaan program EcoBriq di Desa Beririjarak. Isi hanya berdasarkan kegiatan yang benar-benar dilaksanakan dan bukti yang tersedia. Jika data tidak diukur atau tidak diketahui, tulis **Belum diukur** atau **Belum tersedia**; jangan memperkirakan angka.
+Template ini digunakan untuk mencatat pelaksanaan program ecobriket di Desa Beririjarak. Isi hanya berdasarkan kegiatan yang benar-benar dilaksanakan dan bukti yang tersedia. Jika data tidak diukur atau tidak diketahui, tulis **Belum diukur** atau **Belum tersedia**; jangan memperkirakan angka.
 
 ## 1. Identitas kegiatan
 
 | Komponen | Isian |
 | --- | --- |
-| Nama program | EcoBriq – pemanfaatan limbah baglog jamur |
+| Nama program | ecobriket – pemanfaatan limbah baglog jamur |
 | Pelaksana | Sri Wahyuni, Kelompok 28, KKN Fakultas Teknik, Universitas Hamzanwadi |
 | Lokasi | Desa Beririjarak, Kecamatan Wanasaba, Kabupaten Lombok Timur |
 | Hari/tanggal | [Isi sesuai pelaksanaan] |
