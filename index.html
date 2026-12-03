@@ -179,24 +179,50 @@
     .map((link) => document.querySelector(link.getAttribute('href')))
     .filter(Boolean);
 
-  // Tandai bagian yang sedang dibaca pada navigasi utama.
-  if ('IntersectionObserver' in window && navLinks.length && sections.length) {
+  // Sinkronkan menu aktif dengan bagian yang benar-benar berada di posisi baca.
+  if (navLinks.length && sections.length) {
     const linkById = new Map(navLinks.map((link) => [link.hash.slice(1), link]));
-    const activeObserver = new IntersectionObserver((entries) => {
-      const visible = entries
-        .filter((entry) => entry.isIntersecting)
-        .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
 
-      if (!visible) return;
+    const setActiveLink = (id) => {
       navLinks.forEach((link) => {
-        const isActive = link === linkById.get(visible.target.id);
+        const isActive = link === linkById.get(id);
         link.classList.toggle('active', isActive);
         if (isActive) link.setAttribute('aria-current', 'location');
         else link.removeAttribute('aria-current');
       });
-    }, { rootMargin: '-18% 0px -65% 0px', threshold: [0, 0.15, 0.35, 0.6] });
+    };
 
-    sections.forEach((section) => activeObserver.observe(section));
+    const updateActiveLink = () => {
+      const activationLine = Math.min(window.innerHeight * 0.35, 220);
+      let currentSection = sections[0];
+
+      sections.forEach((section) => {
+        if (section.getBoundingClientRect().top <= activationLine) {
+          currentSection = section;
+        }
+      });
+
+      setActiveLink(currentSection.id);
+    };
+
+    navLinks.forEach((link) => {
+      link.addEventListener('click', () => setActiveLink(link.hash.slice(1)));
+    });
+
+    let scrollTicking = false;
+    const handleScroll = () => {
+      if (scrollTicking) return;
+      scrollTicking = true;
+      window.requestAnimationFrame(() => {
+        updateActiveLink();
+        scrollTicking = false;
+      });
+    };
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    window.addEventListener('resize', updateActiveLink);
+    window.addEventListener('hashchange', updateActiveLink);
+    updateActiveLink();
   }
 
   // Pratinjau foto galeri dengan dialog native yang dapat ditutup via Escape.
