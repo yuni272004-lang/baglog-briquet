@@ -2131,3 +2131,75 @@ body:not(.single-page) .contact-card a {
 }
 .single-page .gallery-lightbox-video[hidden],
 .single-page .gallery-lightbox-image[hidden] { display:none; }
+
+
+/* ===== PALET WARNA GRAFIT: LATAR BERLAPIS AGAR TIDAK MONOTON ===== */
+.single-page {
+    background: #232327;
+    color: #F2F2F5;
+}
+.single-page .home-nav,
+.single-page .footer {
+    background: #0E0E10;
+}
+.single-page main {
+    background: #232327;
+}
+.single-page .single-section {
+    background: #232327;
+}
+.single-page .single-section.single-tinted {
+    background: #3E3E45;
+}
+.single-page .single-cards article,
+.single-page .program-card,
+.single-page .single-gallery figure,
+.single-page .catalog-card,
+.single-page .developer-card,
+.single-page .ecobriket-faq details {
+    background: #63636E;
+    border-color: #9A9AA6;
+}
+.single-page .single-heading h2,
+.single-page .single-cards h3,
+.single-page .program-card h3,
+.single-page .catalog-card h3,
+.single-page .developer-card h3,
+.single-page .ecobriket-faq h3 {
+    color: #F2F2F5;
+}
+.single-page .single-heading p,
+.single-page .single-cards p,
+.single-page .program-card p,
+.single-page .program-card li,
+.single-page .single-gallery figcaption,
+.single-page .catalog-card p,
+.single-page .developer-card p,
+.single-page .ecobriket-faq summary,
+.single-page .ecobriket-faq details p {
+    color: #F2F2F5;
+}
+.single-page .single-cards article,
+.single-page .program-card,
+.single-page .single-gallery figure,
+.single-page .catalog-card,
+.single-page .developer-card {
+    box-shadow: 0 8px 22px rgba(14,14,16,.16);
+}
+.single-page .home-nav nav a,
+.single-page .home-nav .logo,
+.single-page .footer,
+.single-page .footer p,
+.single-page .footer small {
+    color: #C9C9D2;
+}
+.single-page .home-nav nav a.active,
+.single-page .home-nav nav a[aria-current="location"],
+.single-page .home-nav nav a::after {
+    color: #F2F2F5;
+    background-color: #9A9AA6;
+}
+.single-page .shop-kicker,
+.single-page .single-gallery figcaption {
+    color: #F2F2F5;
+}
