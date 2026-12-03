@@ -2412,3 +2412,58 @@ body:not(.single-page) .contact-card a {
   object-fit: contain;
   margin: 10px auto 14px;
 }
+
+
+/* ===== PEMULIHAN WARNA FONT AWAL ECOBRIKET ===== */
+/* Mengembalikan warna teks hangat; latar dan tata letak tidak diubah. */
+.single-page,
+.single-page .single-heading p,
+.single-page .single-cards p,
+.single-page .program-card p,
+.single-page .program-card li,
+.single-page .catalog-card p,
+.single-page .catalog-card small,
+.single-page .developer-card p,
+.single-page .ecobriket-faq details p,
+.single-page .single-safety,
+.single-page .program-note,
+.single-page .footer p,
+.single-page .footer small {
+    color: #d1cbc5;
+}
+
+.single-page .single-heading h2,
+.single-page .single-cards h3,
+.single-page .program-card h3,
+.single-page .catalog-card h3,
+.single-page .developer-card h3,
+.single-page .ecobriket-faq h3,
+.single-page .ecobriket-faq summary,
+.single-page .shop-hero h1 {
+    color: #f5f1ec;
+}
+
+.single-page .shop-kicker,
+.single-page .single-steps b,
+.single-page .program-note strong,
+.single-page .shop-hero h1 em,
+.single-page .single-gallery figcaption,
+.single-page .catalog-label,
+.single-page .gallery-lightbox-caption {
+    color: #f0c6a8;
+}
+
+.single-page .home-nav nav a,
+.single-page .home-nav .logo {
+    color: #d8d2cb;
+}
+
+.single-page .home-nav nav a:hover,
+.single-page .home-nav nav a.active,
+.single-page .home-nav nav a[aria-current="location"] {
+    color: #d9bca7;
+}
+
+.single-page .program-number {
+    color: #f0c6a8;
+}
