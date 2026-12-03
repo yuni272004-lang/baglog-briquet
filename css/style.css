@@ -1095,8 +1095,8 @@ button, input, textarea, select {
     background: #f0c6a8;
     transition: right .28s ease;
 }
-.single-page .home-nav nav a:hover::after,
-.single-page .home-nav nav a:focus-visible::after {
+.single-page .home-nav nav a.active::after,
+.single-page .home-nav nav a[aria-current="location"]::after {
     right: 0;
 }
 .single-page .shop-button,
