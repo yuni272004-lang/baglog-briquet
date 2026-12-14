@@ -2544,3 +2544,27 @@ body:not(.single-page) .contact-card a {
   .single-page .catalog-uses { grid-template-columns:1fr; }
   .single-page .catalog-product-info .btn-whatsapp { width:100%; padding:14px 16px; font-size:13px; }
 }
+
+
+/* GALERI ECOBRIKET: tampilkan tahapan dalam satu kolom agar urutan kronologis terbaca dari atas ke bawah pada semua ukuran layar. */
+.single-page .single-gallery {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 20px;
+}
+.single-page .single-gallery figure {
+    width: 100%;
+    max-width: 760px;
+    margin-inline: auto;
+}
+.single-page .single-gallery .gallery-open img,
+.single-page .single-gallery .gallery-video {
+    width: 100%;
+    height: auto;
+    max-height: 420px;
+    object-fit: contain;
+    background: #242424;
+}
+.single-page .single-gallery .gallery-video-wrap {
+    width: 100%;
+}
