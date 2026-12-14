@@ -2680,3 +2680,48 @@ body:not(.single-page) .contact-card a {
   .single-page .program-stats { grid-template-columns:1fr; gap:9px; }
   .single-page .program-stats article { padding:14px; }
 }
+
+
+/* Katalog: ringkasan spesifikasi uji dan kontak pemesanan yang jelas */
+.single-page .catalog-facts {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
+  margin:18px 0 8px;
+}
+.single-page .catalog-facts>div {
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+  min-width:0;
+  padding:12px 14px;
+  border:1px solid #51463f;
+  border-radius:10px;
+  background:#393430;
+}
+.single-page .catalog-facts span,
+.single-page .catalog-contact span {
+  color:#cfc3b9;
+  font-size:12px;
+}
+.single-page .catalog-facts strong {
+  color:#f0c6a8;
+  font-size:13px;
+  line-height:1.4;
+}
+.single-page .catalog-contact {
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+  margin:18px 0 14px;
+}
+.single-page .catalog-contact strong {
+  color:#fff;
+  font-size:17px;
+  letter-spacing:.02em;
+}
+@media(max-width:420px) {
+  .single-page .catalog-facts { grid-template-columns:1fr 1fr; gap:8px; }
+  .single-page .catalog-facts>div { padding:10px; }
+  .single-page .catalog-facts strong { font-size:12px; }
+}
