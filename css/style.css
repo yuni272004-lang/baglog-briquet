@@ -2753,3 +2753,65 @@ body:not(.single-page) .contact-card a {
   .single-page .catalog-facts>div { padding:10px; }
   .single-page .catalog-facts strong { font-size:12px; }
 }
+
+
+/* Identitas pengembang EcoBriket */
+.single-page .developer-card {
+  align-items:flex-start;
+  gap:20px;
+  max-width:900px;
+  padding:28px;
+  background:#302d2a;
+}
+.single-page .developer-card .developer-icon {
+  display:grid;
+  place-items:center;
+  flex:0 0 54px;
+  width:54px;
+  height:54px;
+  border:1px solid #6b5748;
+  border-radius:14px;
+  background:#44382f;
+  font-size:27px;
+}
+.single-page .developer-content { min-width:0; }
+.single-page .developer-label {
+  color:#f0c6a8;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:1.2px;
+}
+.single-page .developer-card .developer-role {
+  margin:0 0 14px;
+  color:#f0c6a8;
+  font-weight:700;
+}
+.single-page .developer-location {
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+  margin-top:18px;
+  padding:14px 16px;
+  border-left:3px solid #d9bca7;
+  background:#393430;
+}
+.single-page .developer-location span {
+  color:#cfc3b9;
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:1px;
+}
+.single-page .developer-location strong {
+  color:#fff;
+  font-size:14px;
+  line-height:1.5;
+}
+@media(max-width:520px) {
+  .single-page .developer-card { gap:13px; padding:20px; }
+  .single-page .developer-card .developer-icon {
+    flex-basis:42px;
+    width:42px;
+    height:42px;
+    font-size:22px;
+  }
+}
