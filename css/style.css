@@ -2648,3 +2648,35 @@ body:not(.single-page) .contact-card a {
     grid-column: 1 / -1;
 }
 
+
+/* Ringkasan data Program KKN EcoBriket */
+.single-page .program-stats {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;
+  max-width:1000px;
+  margin:0 auto 22px;
+}
+.single-page .program-stats article {
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+  padding:20px;
+  border:1px solid #51463f;
+  border-radius:10px;
+  background:#35302d;
+  text-align:center;
+}
+.single-page .program-stats strong { color:#f0c6a8; font-size:clamp(24px,3vw,34px); line-height:1.2; }
+.single-page .program-stats span { color:#d1cbc5; font-size:13px; }
+.single-page .program-note {
+  max-width:1000px;
+  margin:18px auto 0;
+  color:#cfc7c0;
+  font-size:13px;
+  text-align:center;
+}
+@media(max-width:600px) {
+  .single-page .program-stats { grid-template-columns:1fr; gap:9px; }
+  .single-page .program-stats article { padding:14px; }
+}
