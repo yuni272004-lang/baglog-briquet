@@ -2624,8 +2624,36 @@ body:not(.single-page) .contact-card a {
     }
 }
 @media (max-width: 700px) {
+    /* Galeri tetap berbentuk kisi agar tidak memanjang satu kolom di HP. */
     .single-page .single-gallery {
-        grid-template-columns: minmax(0, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+    .single-page .single-gallery figure .gallery-open img {
+        height: 155px;
+    }
+    /* Tahap pencetakan memuat dua foto, jadi gunakan lebar penuh. */
+    .single-page .single-gallery figure:nth-child(5) {
+        grid-column: 1 / -1;
+    }
+    .single-page .single-gallery figure:nth-child(5) .gallery-open img {
+        height: 190px;
+    }
+    .single-page .single-gallery figure figcaption {
+        padding: 11px 10px;
+        font-size: 13px;
+        line-height: 1.4;
+    }
+}
+@media (max-width: 380px) {
+    .single-page .single-gallery {
+        gap: 9px;
+    }
+    .single-page .single-gallery figure .gallery-open img {
+        height: 130px;
+    }
+    .single-page .single-gallery figure:nth-child(5) .gallery-open img {
+        height: 160px;
     }
 }
 
